@@ -1,0 +1,53 @@
+{
+    "bestGuesses": [
+        6,
+        0,
+        0
+    ],
+    "bestTime": 3,
+    "currentStreak": 0,
+    "gameHistory": [
+        {
+            "date": "2025-06-05 23:24:29",
+            "guesses": 3,
+            "isWin": false,
+            "mode": 2
+        },
+        {
+            "date": "2025-06-05 23:23:54",
+            "guesses": 7,
+            "isWin": true,
+            "mode": 1,
+            "timeUsed": 3
+        },
+        {
+            "date": "2025-06-05 23:23:43",
+            "guesses": 6,
+            "isWin": true,
+            "mode": 0
+        },
+        {
+            "date": "2025-06-05 23:23:21",
+            "guesses": 11,
+            "isWin": true,
+            "mode": 1,
+            "timeUsed": 5
+        }
+    ],
+    "loseGames": [
+        0,
+        0,
+        1
+    ],
+    "maxStreak": 3,
+    "totalGames": [
+        1,
+        2,
+        1
+    ],
+    "winGames": [
+        1,
+        2,
+        0
+    ]
+}
